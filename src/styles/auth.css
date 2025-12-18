@@ -1,0 +1,32 @@
+body {
+  background: #0f172a;
+  font-family: Arial, sans-serif;
+}
+
+.auth-box {
+  width: 350px;
+  margin: 80px auto;
+  padding: 20px;
+  background: #111827;
+  border-radius: 10px;
+  color: white;
+}
+
+input, button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+}
+
+button {
+  background: #6366f1;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 5px;
+}
